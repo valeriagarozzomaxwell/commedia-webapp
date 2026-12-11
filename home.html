@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="it" data-view="cellulare">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Divina Commedia · Guida all’Inferno</title>
+  <link rel="stylesheet" href="stile.css">
+  <script defer src="visualizzazione.js"></script>
+  <script defer src="indice.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="home.html">Divina Commedia <span>Inferno</span></a>
+      <button type="button" class="secondary indice-comando" data-apri-indice>Indice</button>
+      <div class="view" role="group" aria-label="Visualizzazione">
+        <button type="button" data-view-button="cellulare" aria-pressed="true">Cellulare</button>
+        <button type="button" data-view-button="lim" aria-pressed="false">LIM</button>
+      </div>
+    </div>
+  </header>
+  <main id="contenuto">
+    <header class="hero">
+      <h1>La Divina Commedia</h1>
+      <p class="intro">Una guida per studiare in classe e ripassare a casa i primi cinque canti dell’Inferno. Puoi cominciare dalla presentazione dell’opera e dalla mappa dell’Inferno, oppure scegliere il canto che stai studiando.</p>
+    </header>
+    <section aria-labelledby="titolo-indice-canti">
+      <h2 id="titolo-indice-canti">Indice</h2>
+      <p><a href="presentazione.html">Presentazione generale</a></p>
+      <dl class="summary" aria-label="Canti dell’Inferno">
+        <div><dt><a href="index.html">Canto I · La selva oscura</a></dt><dd>Dante si smarrisce e incontra Virgilio.</dd></div>
+        <div><dt><a href="canto-ii.html">Canto II · Il dubbio di Dante</a></dt><dd>Le tre donne benedette e la decisione di partire.</dd></div>
+        <div><dt><a href="canto-iii.html">Canto III · La porta dell’Inferno</a></dt><dd>Gli ignavi, l’Acheronte e Caronte.</dd></div>
+        <div><dt><a href="canto-iv.html">Canto IV · Il Limbo</a></dt><dd>L’incontro con i poeti antichi.</dd></div>
+        <div><dt><a href="canto-v.html">Canto V · Paolo e Francesca</a></dt><dd>Minosse e la bufera dei lussuriosi.</dd></div>
+      </dl>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,4 +1,7 @@
 const pagineIndice = [
+  ['Pagina iniziale', 'home.html', [
+    ['Indice dei canti', 'titolo-indice-canti'],
+  ]],
   ['Presentazione generale', 'presentazione.html', [
     ['Analisi metrica e retorica', 'metrica', [
       ['Da ABA a CDC', 'rima-incatenata'],
