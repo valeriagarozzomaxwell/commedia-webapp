@@ -129,6 +129,34 @@ const pagineIndice = [
       ['Flashcard', 'flashcard'],
     ]],
   ]],
+  ['Inferno · Canto VI', 'canto-vi.html', [
+    ['Analisi', 'analisi', [
+      ['Dal risveglio di Dante alla pioggia del terzo cerchio', 'analisi-v1'],
+      ['Cerbero e il contrappasso dei golosi', 'analisi-v13'],
+      ['Ciacco si presenta', 'analisi-v34'],
+      ['Tre domande su Firenze e la profezia', 'analisi-v58'],
+      ['I fiorentini illustri e il ritorno al fango', 'analisi-v77'],
+      ['Il Giudizio universale e l’arrivo di Pluto', 'analisi-v94'],
+    ]],
+    ['Sintesi visiva', 'sintesi'],
+    ['Testo e parafrasi', 'lettura', [
+      ['Versi del canto', 'versi'],
+      ['Parafrasi per blocchi di versi', 'parafrasi'],
+    ]],
+    ['Esercizi e ripasso', 'esercizi', [
+      ['Scelta multipla', 'scelta-multipla'],
+      ['Parafrasi', 'esercizi-parafrasi'],
+      ['Completamento breve', 'completamento-breve'],
+      ['Flashcard', 'flashcard'],
+    ]],
+  ]],
+  ['Il tema politico · I tre canti VI', 'canti-politici.html', [
+    ['Perché Dante parla di politica', 'politica'],
+    ['Inferno VI · Ciacco e Firenze', 'firenze'],
+    ['Purgatorio VI · Sordello e l’Italia divisa', 'italia'],
+    ['Paradiso VI · Giustiniano e l’aquila imperiale', 'impero'],
+    ['I tre canti VI a confronto', 'confronto'],
+  ]],
 ];
 
 const apriIndice = document.querySelector('[data-apri-indice]');

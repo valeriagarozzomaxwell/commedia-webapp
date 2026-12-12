@@ -35,13 +35,27 @@ button { background: var(--brick); border: 1px solid var(--brick); border-radius
 .view button { border-color: transparent; background: transparent; color: var(--brick); font-weight: 650; }
 .view button[aria-pressed="true"] { background: var(--brick); color: white; }
 .indice-comando { margin-inline-start: auto; font-size: .9em; }
-#indice-comune { width: min(calc(100% - 1.5rem), 42rem); max-height: 88dvh; padding: 0; background: var(--paper); color: var(--ink); border: 1px solid var(--brick); border-radius: .55rem; }
-#indice-comune::backdrop { background: #2825218c; }
+.comandi-consultazione { display: flex; gap: .45em; margin-inline-start: auto; font-size: .9em; }
+.comandi-consultazione .indice-comando { margin-inline-start: 0; font-size: inherit; }
+@media (max-width: 24rem) {
+  .bar:has(.comandi-consultazione) { column-gap: .5rem; }
+  .comandi-consultazione button, .bar:has(.comandi-consultazione) .view button { padding-inline: .5em; }
+}
+#indice-comune, #ricerca-comune { width: min(calc(100% - 1.5rem), 42rem); max-height: 88dvh; padding: 0; background: var(--paper); color: var(--ink); border: 1px solid var(--brick); border-radius: .55rem; }
+#indice-comune::backdrop, #ricerca-comune::backdrop { background: #2825218c; }
 .indice-testata { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; gap: .6em; padding: .65em .8em; background: var(--paper); border-bottom: 1px solid var(--line); }
 .indice-testata h2 { margin: 0; font-size: 1.4em; }
 #indice-comune [role="navigation"] { padding: .2em .8em .8em; }
 #indice-comune ul { margin: .25em 0; padding-inline-start: 1.15em; }
 #indice-comune li a { display: inline-block; padding-block: .22em; }
+.contenuto-ricerca { padding: .8em; }
+.contenuto-ricerca label { display: block; font-weight: 650; }
+#parola-ricerca { width: 100%; min-height: 44px; margin-block: .25em; padding: .35em .6em; border: 1px solid var(--brick); border-radius: .35rem; background: var(--panel); color: var(--ink); }
+#stato-ricerca { margin: .4em 0; color: var(--muted); }
+#risultati-ricerca { margin: 0; padding-inline-start: 1.45em; }
+#risultati-ricerca li { padding-block: .6em; border-bottom: 1px solid var(--line); }
+#risultati-ricerca a { font-weight: 680; overflow-wrap: anywhere; }
+#risultati-ricerca p { margin: .2em 0 0; overflow-wrap: anywhere; }
 .hero { border-bottom: 1px solid var(--line); padding-block: clamp(.9rem, 2.8vw, 2rem) .9rem; }
 .hero .label { margin-block: 0 .4rem; }
 .label { color: var(--brick); font-weight: 750; letter-spacing: .085em; text-transform: uppercase; font-size: .84em; }

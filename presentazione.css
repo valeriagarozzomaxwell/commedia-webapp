@@ -19,6 +19,9 @@
 .versi-schema div + div { margin-top: .22em; }
 .versi-schema span { color: var(--brick); font: bold .76em system-ui, sans-serif; white-space: nowrap; }
 .confronto dt { margin-bottom: .15em; }
+@media (min-width: 67rem) {
+  [data-view="lim"] #confronto .confronto { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 .riquadro { border-top: 3px solid var(--brick); }
 .riquadro h3, .riquadro p:first-of-type { margin-top: 0; }
 .riquadro p:last-child { margin-bottom: 0; }

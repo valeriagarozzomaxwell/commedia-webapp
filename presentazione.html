@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="presentazione.css">
   <script defer src="visualizzazione.js"></script>
   <script defer src="indice.js"></script>
+  <script defer src="dati-ricerca.js"></script>
+  <script defer src="cerca.js"></script>
 </head>
 <body>
   <a class="skip" href="#contenuto">Vai al contenuto</a>
@@ -33,6 +35,7 @@
       <a href="canto-iii.html">Canto III</a>
       <a href="canto-iv.html">Canto IV</a>
       <a href="canto-v.html">Canto V</a>
+      <a href="canto-vi.html">Canto VI</a>
     </nav>
     <nav class="indice-presentazione" aria-label="Indice della presentazione">
       <a href="#metrica">Metrica e retorica</a>
@@ -193,39 +196,39 @@
       <h3 id="cerchi">I cerchi, dall’ingresso al fondo</h3>
       <p id="istruzioni-mappa">Apri un livello per vedere chi vi si trova e in quali canti compare. Puoi usare anche Tab e Invio.</p>
       <div class="mappa-inferno" role="group" aria-labelledby="istruzioni-mappa">
-        <details name="livelli" class="soglia">
+        <details id="mappa-prima-della-porta" name="livelli" class="soglia">
           <summary><span>Prima della porta</span><strong>Selva e viaggio verso l’Inferno</strong></summary>
           <div class="livello"><p>Selva, colle, fiere e incontro con Virgilio (I). Preparazione al viaggio e intervento delle tre donne benedette (II).</p><a href="index.html">Apri la scheda del canto I</a> · <a href="canto-ii.html">Apri la sintesi del canto II</a></div>
         </details>
-        <details name="livelli" class="soglia">
+        <details id="mappa-antinferno" name="livelli" class="soglia">
           <summary><span>Ingresso</span><strong>Porta, Antinferno e Acheronte</strong></summary>
           <div class="livello"><p>Oltre la porta, nell’Antinferno, Dante trova gli ignavi e gli angeli che evitarono di schierarsi. Più avanti Caronte traghetta i dannati oltre l’Acheronte (III).</p><a href="canto-iii.html#analisi-v1">Apri la scheda del canto III</a></div>
         </details>
-        <details name="livelli">
+        <details id="mappa-limbo" name="livelli">
           <summary><span>I cerchio</span><strong>Limbo</strong></summary>
           <div class="livello"><p>Tra gli spiriti del Limbo ci sono i bambini morti senza battesimo e i giusti vissuti prima del cristianesimo. Desiderano vedere Dio senza speranza di poterlo fare. Qui Dante incontra i grandi poeti antichi (IV).</p></div>
         </details>
-        <details name="livelli">
+        <details id="mappa-lussuriosi" name="livelli">
           <summary><span>II cerchio</span><strong>Lussuriosi</strong></summary>
           <div class="livello"><p>Minosse ascolta la confessione delle anime e indica il cerchio della pena. La bufera travolge chi si lasciò trascinare dalla passione. Qui Dante incontra Paolo e Francesca (V).</p><a href="canto-v.html#analisi-v1">Apri la scheda del canto V</a></div>
         </details>
-        <details name="livelli">
+        <details id="mappa-golosi" name="livelli">
           <summary><span>III cerchio</span><strong>Golosi</strong></summary>
-          <div class="livello"><p>I golosi giacciono nel fango sotto una pioggia sporca e gelida. Li tormenta Cerbero. Dante parla con Ciacco (VI).</p></div>
+          <div class="livello"><p>I golosi giacciono nel fango sotto una pioggia sporca e gelida. Li tormenta Cerbero. Dante parla con Ciacco (VI).</p><a href="canto-vi.html#analisi-v13">Apri la scheda del canto VI</a></div>
         </details>
-        <details name="livelli">
+        <details id="mappa-avari-prodighi" name="livelli">
           <summary><span>IV cerchio</span><strong>Avari e prodighi</strong></summary>
           <div class="livello"><p>Custoditi da Pluto, spingono pesi in direzioni opposte. Quando si scontrano, si rinfacciano di avere accumulato o sperperato i loro beni (VII).</p></div>
         </details>
-        <details name="livelli">
+        <details id="mappa-stige" name="livelli">
           <summary><span>V cerchio</span><strong>Iracondi e accidiosi nello Stige</strong></summary>
           <div class="livello"><p>Gli iracondi si aggrediscono nella palude. Sotto il fango, le anime che trattennero in sé un’ira cupa gorgogliano senza riuscire a parlare chiaramente. Flegiàs trasporta i due poeti verso la città di Dite (VII–VIII).</p></div>
         </details>
-        <details name="livelli">
+        <details id="mappa-dite" name="livelli">
           <summary><span>VI cerchio</span><strong>Eretici nella città di Dite</strong></summary>
           <div class="livello"><p>Dentro le mura di Dite, gli eretici sono distesi in tombe infuocate. Dante incontra Farinata degli Uberti e Cavalcante de’ Cavalcanti (IX–XI).</p></div>
         </details>
-        <details name="livelli">
+        <details id="mappa-violenti" name="livelli">
           <summary><span>VII cerchio</span><strong>Violenti · tre gironi</strong></summary>
           <div class="livello">
             <ol>
@@ -235,7 +238,7 @@
             </ol>
           </div>
         </details>
-        <details name="livelli">
+        <details id="mappa-malebolge" name="livelli">
           <summary><span>VIII cerchio</span><strong>Fraudolenti · Malebolge</strong></summary>
           <div class="livello">
             <p>Dieci fossati concentrici, detti bolge (XVIII–XXX). Si scende dal VII cerchio sul dorso di Gerione (XVII).</p>
@@ -245,7 +248,7 @@
             </ol>
           </div>
         </details>
-        <details name="livelli">
+        <details id="mappa-cocito" name="livelli">
           <summary><span>IX cerchio</span><strong>Traditori · Cocito</strong></summary>
           <div class="livello">
             <p>Il lago ghiacciato è diviso in quattro zone. I giganti stanno presso il pozzo che separa Malebolge da Cocito (XXXI).</p>
