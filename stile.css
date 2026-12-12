@@ -91,6 +91,8 @@ dd { margin: .13em 0 0; }
 .catena-aiuto li::before { content: counter(aiuto); position: absolute; inset: .65em auto auto .65em; width: 1.55em; height: 1.55em; display: grid; place-items: center; border-radius: 50%; background: var(--brick); color: white; font-weight: 750; }
 .catena-aiuto strong { display: block; color: var(--brick); }
 .incisione { margin: 0; max-width: 23rem; }
+.schema-primo .summary > div:first-child, .con-intreccio > div:first-child { grid-column: 1 / -1; }
+.miniatura-primo, .incisione.miniatura { max-width: 100%; margin-top: 1em; }
 .incisione img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: .35rem; }
 figcaption { margin-top: .38em; }
 @media (min-width: 46rem) {
