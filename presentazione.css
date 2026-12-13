@@ -15,9 +15,9 @@
 .terzine li { display: grid; grid-template-columns: auto 1fr; gap: .05em .7em; align-items: baseline; }
 .terzine strong { color: var(--brick); }
 .terzine li > :last-child { grid-column: 1 / -1; }
-.versi-schema { font-family: Georgia, serif; }
+.versi-schema { font-family: var(--versi); }
 .versi-schema div + div { margin-top: .22em; }
-.versi-schema span { color: var(--brick); font: bold .76em system-ui, sans-serif; white-space: nowrap; }
+.versi-schema span { color: var(--brick); font: bold .76em var(--testo); white-space: nowrap; }
 .confronto dt { margin-bottom: .15em; }
 @media (min-width: 67rem) {
   [data-view="lim"] #confronto .confronto { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -76,3 +76,5 @@
   [data-view="lim"] .mappa-inferno details:nth-of-type(11) { --fascia: 68%; }
   [data-view="lim"] .bolge { columns: 2; column-gap: 2em; }
 }
+.mappa-inferno {background:#e9f1f1}
+.mappa-inferno .soglia summary {background:#f3f8f8}

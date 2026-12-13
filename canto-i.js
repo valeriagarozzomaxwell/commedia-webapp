@@ -187,6 +187,7 @@ const canto = {
     [112, 129, 'Il percorso e le guide', 'Per il tuo bene, disse Virgilio, ti conviene seguirmi. Ti guiderò fuori di qui attraverso il regno eterno. Sentirai grida disperate e vedrai le anime sofferenti di un tempo invocare una seconda morte. Vedrai anche anime felici pur nella sofferenza, perché sperano di raggiungere un giorno i beati. Se vorrai salire fino a loro, ti lascerò con un’anima più degna di me. Dio, che regna lassù, non permette che io conduca altri nella sua città perché non seguii la sua legge. Dio esercita il suo potere dappertutto e lassù ha la sua città e il suo trono. Felice chi vi è accolto.'],
     [130, 136, 'Dante accetta', 'Pregai il poeta, in nome del Dio che non aveva conosciuto, di aiutarmi a sfuggire a quel pericolo e a uno peggiore. Gli chiesi di condurmi nei luoghi che aveva descritto, perché potessi vedere la porta di san Pietro e le anime di cui mi aveva parlato. Allora si mise in cammino e io lo seguii.'],
   ],
+  noteAnalisi: [24, 29, 42, 63, 65, 68, 75, 87, 91, 136],
   figure: [
     [1, 1, 'cammin di nostra vita', 'Metafora del cammino', 'Il corso della vita è rappresentato come una strada da percorrere. Treccani parla di analogia preposizionale perché «di» lega le due immagini.', ['treccani']],
     [2, 2, 'selva oscura', 'Allegoria della selva', 'Il bosco buio rappresenta anche lo smarrimento morale e la condizione di peccato.', ['treccani', 'studenti', 'genesini']],

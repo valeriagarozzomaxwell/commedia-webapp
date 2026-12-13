@@ -83,6 +83,7 @@ const canto = {
     [112, 129, 'La traversata delle anime', 'Come in autunno le foglie si staccano una dopo l’altra, finché il ramo vede a terra tutto il suo fogliame, così i discendenti malvagi di Adamo si gettano dalla riva uno dopo l’altro. Rispondono ai cenni del nocchiere come un uccello al suo richiamo. Vanno così sulle acque scure. Prima ancora che siano scesi sull’altra sponda, da questa parte si raduna un nuovo gruppo. Il maestro mi spiegò che tutti quelli che muoiono sotto l’ira di Dio arrivano qui da ogni paese. Sono pronti a passare perché la giustizia divina li spinge e trasforma la paura in desiderio. Da qui non passa mai un’anima buona. Perciò potevo capire il senso della protesta di Caronte contro di me.'],
     [130, 136, 'Lo svenimento', 'Appena Virgilio ebbe finito di parlare, quella terra scura tremò tanto forte che il ricordo della paura mi fa ancora sudare. Dal terreno bagnato di lacrime si levò un vento che fece balenare un lampo rosso. Persi i sensi e caddi come una persona che si addormenta all’improvviso.'],
   ],
+  noteAnalisi: [10, 15, 19, 23, 39, 51, 52, 62, 75, 80, 84, 98, 115],
   figure: [
     [1, 3, 'Per me si va', 'Anafora e personificazione', 'La stessa formula apre tre versi. La porta parla in prima persona e annuncia, con un ritmo solenne, che cosa attende i dannati.', ['studenti', 'rizzoli']],
     [2, 3, 'per me si va', 'Anafora', 'La formula del v. 1 ritorna nei due versi successivi e unisce luogo, pena e persone condannate.', ['studenti', 'rizzoli']],

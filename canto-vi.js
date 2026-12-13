@@ -75,6 +75,7 @@ const canto = {
     [94, 105, 'Dal Giudizio alla domanda sulla pena', 'La mia guida disse che Ciacco non si sarebbe più rialzato prima del suono della tromba angelica, quando sarebbe venuto Dio, avverso ai dannati. Ciascuno avrebbe ritrovato la propria tomba, ripreso il proprio corpo e udito la sentenza eterna. Attraversammo lentamente quell’ammasso sporco di ombre e pioggia, parlando un poco della condizione futura. Chiesi a Virgilio se quei tormenti sarebbero cresciuti dopo il Giudizio, sarebbero diminuiti o sarebbero rimasti altrettanto dolorosi.'],
     [106, 115, 'La risposta di Virgilio e Pluto', 'Mi disse di ricordare il principio che avevo studiato: quanto più un essere è completo, tanto più intensamente sente il piacere e il dolore. Anche se quei dannati non raggiungeranno mai la perfezione vera, dopo il Giudizio si aspettano una condizione più completa di quella attuale. Percorremmo in cerchio la strada, parlando di più di quanto qui racconto. Arrivammo al punto da cui si scende e lì trovammo Pluto, il grande nemico.'],
   ],
+  noteAnalisi: [9, 12, 16, 25, 36, 38, 48, 62, 64, 89, 113, 115],
   figure: [
     [1, 3, "che si chiuse", "Metafora", "Lo svenimento è espresso come una chiusura della coscienza.", ['testo']],
     [4, 4, "novi tormenti e novi tormentati", "Figura etimologica e ripetizione", "«Tormenti» e «tormentati» condividono la radice. Il doppio «novi» sottolinea il cambio di cerchio.", ['studenti']],
