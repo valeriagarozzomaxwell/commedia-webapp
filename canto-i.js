@@ -129,11 +129,16 @@ const canto = {
       'Il veltro promette a Dante terre e ricchezze.',
       'Entrambi vogliono impedire a Dante di lasciare la selva.',
     ], 0, 'La fame della lupa rappresenta la cupidigia. Il nutrimento del veltro esprime i valori opposti all’avidità (vv. 94–105).'],
-    ['Perché le anime del Purgatorio sono «contente» pur soffrendo?', [
-      'Perché Virgilio promette di far cessare subito la loro pena.',
-      'Perché credono di trovarsi già in Paradiso.',
-      'Perché sperano di raggiungere i beati quando finirà la purificazione.',
-    ], 2, 'I vv. 118–120 uniscono sofferenza e speranza. È questa speranza a distinguerle dalle anime dannate.'],
+    ['Perché Virgilio può guidare Dante attraverso l’Inferno e il Purgatorio, ma non fino al Paradiso?', [
+      'Perché rappresenta la ragione umana, che da sola non basta a raggiungere la beatitudine.',
+      'Perché rappresenta la fede, necessaria soltanto per riconoscere il peccato.',
+      'Perché rappresenta la poesia, che perde ogni funzione dopo il Purgatorio.',
+    ], 0, 'Virgilio annuncia che per salire in Paradiso Dante avrà bisogno di un’altra guida, Beatrice (vv. 121–129). Sul piano allegorico, la ragione aiuta a riconoscere il male e a scegliere il bene, ma per arrivare a Dio occorre anche la fede.'],
+    ['Perché il canto I dell’Inferno è considerato il proemio dell’intera Commedia?', [
+      'Perché racconta l’origine dei tre regni ultraterreni.',
+      'Perché presenta la condizione iniziale di Dante, il significato e l’itinerario del viaggio.',
+      'Perché anticipa tutti i personaggi che Dante incontrerà.',
+    ], 1, 'Il proemio è l’introduzione a un’opera. Dante si smarrisce nella selva (vv. 1–3) e Virgilio gli indica il percorso attraverso i tre regni (vv. 112–129). Scopriamo così perché Dante parte e quale cammino lo attende per ritrovare la via del bene.'],
     ['In «selva selvaggia e aspra e forte» (v. 5), quale figura si riconosce dalla ripetizione di «e»?', [
       'La similitudine.',
       'Il polisindeto.',
