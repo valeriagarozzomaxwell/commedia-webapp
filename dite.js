@@ -1,35 +1,5 @@
 (() => {
-  const schede = [
-    ['Chi sorveglia il quarto cerchio?', 'Pluto. Virgilio lo fa tacere ricordandogli la volontà divina (VII).'],
-    ['Quale compito ha la Fortuna?', 'Fa passare i beni terreni da una famiglia o da un popolo all’altro (VII).'],
-    ['Quale indizio rivela la presenza degli accidiosi?', 'Le bolle prodotte dai loro sospiri sotto il fango (VII).'],
-    ['Chi guida la barca sullo Stige?', 'Flegiàs. Sulla barca Dante e Virgilio raggiungono Dite (VIII).'],
-    ['Chi riconosce Dante nel fango?', 'Filippo Argenti, un fiorentino punito fra gli iracondi (VIII).'],
-    ['Perché Virgilio copre gli occhi a Dante?', 'Le Furie chiamano Medusa, che potrebbe trasformarlo in pietra (IX).'],
-    ['Chi apre la porta di Dite e come?', 'Il messo celeste, con un piccolo bastone (IX).'],
-    ['Che cosa si trova subito oltre le mura?', 'Il VI cerchio, con i sepolcri infuocati degli eretici (IX–X).']
-  ];
   const cerca = id => document.getElementById(id);
-  let numero = 0;
-  function presenta() {
-    cerca('domanda').textContent = (numero + 1) + ' di ' + schede.length + ' · ' + schede[numero][0];
-    cerca('risposta').hidden = true;
-    cerca('risposta').textContent = schede[numero][1];
-    cerca('mostra').textContent = 'Mostra risposta';
-    cerca('mostra').setAttribute('aria-expanded', 'false');
-    cerca('avanti').textContent = numero === schede.length - 1 ? 'Ricomincia' : 'Successiva';
-  }
-  cerca('mostra').onclick = () => {
-    const risposta = cerca('risposta');
-    risposta.hidden = !risposta.hidden;
-    cerca('mostra').textContent = risposta.hidden ? 'Mostra risposta' : 'Nascondi risposta';
-    cerca('mostra').setAttribute('aria-expanded', !risposta.hidden);
-  };
-  cerca('avanti').onclick = () => {
-    numero = (numero + 1) % schede.length;
-    presenta();
-  };
-  presenta();
 
   function verifica(form, correggi) {
     const pulsante = document.createElement('button');

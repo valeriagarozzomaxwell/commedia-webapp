@@ -162,17 +162,4 @@ const canto = {
     [58, 63, 'Risposi a Ciacco che il suo tormento mi pesava tanto da farmi piangere. Gli chiesi che cosa sarebbe successo ai cittadini della città divisa, se ci fosse qualche persona giusta e perché tanta discordia avesse assalito Firenze.', 'Tieni separate le tre domande. «A che verranno» significa «a che cosa arriveranno» e «partita» vuol dire «divisa».', 'La compassione per Ciacco introduce una domanda sulla responsabilità civile.'],
     [70, 75, 'La fazione dei Neri resterà a lungo al potere e terrà oppressi gli avversari, che ne piangano o si indignino. Ci sono due persone giuste e nessuno le ascolta. La superbia, l’invidia e l’avarizia hanno acceso gli animi dei cittadini.', 'Esplicita il soggetto sottinteso di «terrà». Chiarisci «intesi» come «ascoltati» e «faville» come «scintille».', 'La risposta va dal successo della fazione alle cause morali che alimentano la discordia.'],
   ],
-  schede: [
-    ["Quali gesti segnano l’inizio e la fine dell’incontro?","Ciacco si mette a sedere e poi ricade fra le anime distese (vv. 37–39 e 91–93)."],
-    ['Chi sta nel terzo cerchio?', 'I golosi, sotto una pioggia di acqua sporca, neve e grandine (vv. 7–12 e 49–57).'],
-    ['Che cosa riprende Dante dal Cerbero antico?', 'Il cane infernale con tre gole. Nella Commedia tormenta i golosi del terzo cerchio (vv. 13–18).'],
-    ['Come lo placa Virgilio?', 'Gli getta terra nelle gole (vv. 25–33).'],
-    ['Come funziona il contrappasso dei golosi?', 'Il piacere cercato si capovolge nel disgusto. La fame di Cerbero richiama per analogia la loro avidità.'],
-    ['Chi è Ciacco?', 'Un fiorentino dannato per la gola. La sua identità storica è incerta (vv. 49–57).'],
-    ['Che cosa chiede Dante a Ciacco?', 'Il futuro della città, se vi siano giusti e perché Firenze sia divisa (vv. 58–63).'],
-    ['Come cambia il potere a Firenze?', 'Dopo un successo dei Bianchi, i Neri prendono il sopravvento (vv. 64–72).'],
-    ['Quali sono le tre faville?', 'Superbia, invidia e avarizia. Le scintille sono una metafora dei vizi che accendono la discordia (vv. 74–75).'],
-    ['Che cosa chiede Ciacco a Dante?', 'Di farlo ricordare sulla terra (vv. 88–90).'],
-    ['Perché la pena aumenterà dopo il Giudizio?', 'Con la resurrezione del corpo l’anima potrà percepire più intensamente il dolore (vv. 94–111).'],
-  ],
 };

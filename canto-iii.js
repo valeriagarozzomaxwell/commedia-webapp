@@ -176,17 +176,4 @@ const canto = {
       'Conserva i due paragoni. Le foglie spiegano il movimento in successione. L’uccello richiama la risposta pronta al cenno di Caronte.',
       'Alla paura e alle grida si unisce una scena visiva più lenta: il lettore vede la folla scomporsi nelle singole anime che partono.'],
   ],
-  schede: [
-    ["Che cosa fa Virgilio subito prima di entrare?","Con volto sereno prende Dante per mano e lo rassicura (vv. 19–21)."],
-    ['Chi parla nei primi nove versi?', 'La porta dell’Inferno, che parla in prima persona attraverso l’iscrizione (vv. 1–11).'],
-    ['Quale figura crea la ripetizione di «Per me si va»?', 'Un’anafora. La stessa formula apre tre versi e dà solennità alla scritta (vv. 1–3).'],
-    ['Che cosa annunciano le parole «Lasciate ogne speranza»?', 'Chi entra come dannato non può più sperare nella salvezza: la pena è eterna (vv. 7–9).'],
-    ['Dove sono gli ignavi e chi li accompagna?', 'Nell’Antinferno, prima dell’Acheronte, insieme agli angeli che non si schierarono (vv. 34–42 e 70–78).'],
-    ['Come si collega l’insegna alla colpa degli ignavi?', 'Chi rinunciò a scegliere una causa deve ora correre senza sosta dietro a un’insegna senza meta (vv. 52–57).'],
-    ['Chi potrebbe essere il responsabile del «gran rifiuto»?', 'L’ipotesi più nota è Celestino V, che rinunciò al papato. Dante non nomina il personaggio (vv. 58–60).'],
-    ['Qual è il compito di Caronte?', 'Traghetta i dannati sull’altra riva dell’Acheronte (vv. 82–111).'],
-    ['Perché Caronte rifiuta Dante?', 'Perché Dante è ancora vivo. Virgilio dice che il viaggio è voluto dal cielo (vv. 88–96).'],
-    ['A che cosa somigliano le anime che si imbarcano?', 'A foglie d’autunno che cadono una dopo l’altra e a uccelli che rispondono al richiamo (vv. 112–117).'],
-    ['Come si chiude il canto?', 'Dopo un terremoto e un lampo rosso, Dante perde i sensi. L’attraversamento del fiume non viene narrato (vv. 130–136).'],
-  ],
 };

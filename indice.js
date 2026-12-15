@@ -2,6 +2,7 @@ const pagineIndice = [
   ['Pagina iniziale', 'home.html', [
     ['Indice dei canti', 'titolo-indice-canti'],
   ]],
+  ['Ripasso con le flashcard', 'ripasso.html', [['Scegli le sezioni', 'flashcard']]],
   ['Presentazione generale', 'presentazione.html', [
     ['Analisi metrica e retorica', 'metrica', [
       ['Da ABA a CDC', 'rima-incatenata'],
@@ -34,6 +35,7 @@ const pagineIndice = [
     ['Gli stili e la lingua di Dante', 'lingua', [
       ['La lingua di Dante oggi', 'lingua-oggi'],
     ]],
+    ['Flashcard', 'flashcard'],
   ]],
   ['Inferno · Canto I', 'index.html', [
     ['Analisi', 'analisi', [
@@ -70,6 +72,7 @@ const pagineIndice = [
       ['Chi ricordare', 'sintesi-donne'],
       ['Perché conta', 'sintesi-perche'],
     ]],
+    ['Flashcard', 'flashcard'],
   ]],
   ['Inferno · Canto III', 'canto-iii.html', [
     ['Analisi', 'analisi', [
@@ -106,6 +109,7 @@ const pagineIndice = [
     ['Sintesi visiva', 'sintesi', [
       ['Il percorso di Dante', 'percorso'],
     ]],
+    ['Flashcard', 'flashcard'],
   ]],
   ['Inferno · Canto V', 'canto-v.html', [
     ['Analisi', 'analisi', [
@@ -293,8 +297,9 @@ document.addEventListener('DOMContentLoaded', () => {
   new ResizeObserver(() => radice.style.setProperty('--testata', testata.offsetHeight + 10 + 'px')).observe(testata);
   const pagina = percorsoCorrente;
   const canti = pagineIndice.filter(([nome]) => nome.startsWith('Inferno · Canto'));
-  const indice = canti.findIndex(([,file])=>file===pagina);
-  const nome = indice >= 0 ? canti[indice][0].split(' · ')[1] : pagina==='home.html' ? 'Home' : pagina==='presentazione.html' ? 'Presentazione' : pagina==='dite.html' ? 'VII–IX' : 'Canti politici';
+  const tappe = pagineIndice.filter(([titolo]) => titolo.startsWith('Inferno · '));
+  const indice = tappe.findIndex(([,file])=>file===pagina);
+  const nome = indice >= 0 ? tappe[indice][0].split(' · ')[1] : pagina==='home.html' ? 'Home' : pagina==='presentazione.html' ? 'Presentazione' : pagina==='ripasso.html' ? 'Ripasso' : 'Canti politici';
   const episodi = tutti('#analisi article');
   const preferiti = leggiLocale('versi', {});
   const elenco = crea('div','','salvati');
@@ -319,7 +324,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function ripresa() {
       percorsi.querySelector('a.riprendi')?.remove();
       const ultimo = leggiLocale('ultimo',null);
-      if (ultimo && canti.some(([,file])=>file===ultimo.file)) {
+      if (ultimo && tappe.some(([,file])=>file===ultimo.file)) {
         const link = vai('Riprendi · '+ultimo.titolo, ultimo.file+'#'+ultimo.id);
         link.className='riprendi';
         percorsi.prepend(link);
@@ -329,29 +334,50 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('pageshow',ripresa);
     percorsi.append(crea('h2','Che cosa vuoi fare?'));
     const griglia = crea('div','','griglia-percorsi');
-    for (const [titolo,id] of [['Studiare','analisi'],['Ripassare velocemente','sintesi'],['Allenarmi','esercizi'],['Usare le flashcard','flashcard']]) {
+    for (const [titolo,id] of [['Studiare','analisi'],['Ripassare velocemente','sintesi'],['Allenarmi','esercizi']]) {
       const scelta = crea('details','');
       scelta.name = 'attivita';
       scelta.append(crea('summary',titolo));
       for (const [tit,file,sezioni] of canti) {
-        if (sezioni.some(([,dest])=>dest===(id==='flashcard'?'esercizi':id))) {
+        if (sezioni.some(([,dest])=>dest===id)) {
           scelta.append(vai(tit.split(' · ')[1], file+'#'+id));
         }
       }
       griglia.append(scelta);
     }
+    const ripasso = vai('Ripasso con le flashcard', 'ripasso.html');
+    ripasso.className = 'apri-ripasso';
+    griglia.append(ripasso);
     percorsi.append(griglia);
     uno('.hero').after(percorsi);
   }
   if (indice>=0) {
     const vicini = crea('div','','actions vicini');
-    for (const passo of [-1,1]) {
-      const vicino = canti[indice+passo];
-      if (vicino) vicini.append(vai((passo<0?'← ':'')+vicino[0].split(' · ')[1]+(passo>0?' →':''), vicino[1]));
+    function collegaTappa(tappa, precedente) {
+      if (!tappa) return;
+      const [titolo, file] = tappa;
+      const etichetta = file === 'dite.html' ? 'VII–IX · Verso Dite' : titolo.split(' · ')[1];
+      vicini.append(vai(precedente ? '← ' + etichetta : etichetta + ' →', file));
     }
-    if (pagina==='canto-vi.html') vicini.append(vai('Verso Dite · VII–IX →', 'dite.html'));
+    collegaTappa(tappe[indice-1], true);
+    vicini.append(vai('Indice dei canti', 'home.html#titolo-indice-canti'));
+    collegaTappa(tappe[indice+1], false);
+    if (pagina === 'dite.html') vicini.append(vai('Torna alla mappa', '#percorso'));
+    const fondo = vicini.cloneNode(true);
+    for (const gruppo of [vicini, fondo]) {
+      gruppo.addEventListener('click', evento => {
+        const link = evento.target.closest('a');
+        if (!link) return;
+        if (link.pathname !== location.pathname) {
+          const url = new URL(link.href);
+          url.searchParams.set('vista', radice.dataset.view);
+          link.href = url.href;
+        }
+        strumenti.close();
+      });
+    }
     strumenti.append(vicini);
-    uno('.firma').before(vicini.cloneNode(true));
+    uno('.firma').before(fondo);
   }
   for (const numero of tutti('.poem .number')) {
     const id = numero.parentElement.id;
@@ -549,6 +575,8 @@ document.addEventListener('DOMContentLoaded', () => {
   for (const voce of document.querySelectorAll('.griglia-percorsi summary')) {
     icona(voce,voce.nextElementSibling.hash.slice(1));
   }
+  const ripasso = document.querySelector('.apri-ripasso');
+  if (ripasso) icona(ripasso, 'flashcard');
   const capitolo = document.querySelector('main:has(#analisi) .hero .label');
   if (capitolo) {
     const numero = capitolo.textContent.split(' ').pop();

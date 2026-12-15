@@ -4,7 +4,7 @@ const canto = {
     studenti: ['Studenti.it, Inferno, canto I', 'https://www.studenti.it/canto-1-inferno-dante-analisi-parafrasi-spiegazione-figure-retoriche.html'],
     genesini: ['P. Genesini, commento al canto I · Università di Bologna', 'https://www.doc.mode.unibo.it/sites/default/files/docsala/canto_1_inferno_e_parafrasi_di_p._genesini.pdf'],
     commento: ['Divina Commedia Online, commento al canto I', 'https://divinacommediaonline.it/it/inferno/canto-1'],
-    testo: ['Dante Lab, Inferno I', 'https://dantelab.dartmouth.edu/reader'],
+    testo: ['Wikisource, Inferno I', 'https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I'],
   },
   sintesi: [
     ['Intreccio', [
@@ -78,21 +78,6 @@ const canto = {
       ['Un proemio per tutta la Commedia',
         'Il proemio è l’introduzione di un’opera. Il primo canto apre l’Inferno e presenta le ragioni e la direzione dell’intero viaggio. A 33 canti per ciascuna delle tre cantiche si aggiunge questo canto introduttivo: l’Inferno ne conta 34 e l’intera Commedia 100.'],
     ], ['genesini', 'studenti']],
-  ],
-  schede: [
-    ['Che cosa cambia tra «nostra» e «mi»?', '«Nostra» coinvolge tutti. «Mi» introduce l’esperienza personale di Dante (vv. 1–2).'],
-    ['Perché la strada smarrita è un’allegoria?', 'Perdere il sentiero nel bosco rappresenta anche l’allontanarsi dal bene (vv. 1–3).'],
-    ['Chi è l’anima «più di me degna»?', 'Beatrice. Potrà guidare Dante dove la sola ragione umana non basta (vv. 121–123).'],
-    ['Dove si ritrova Dante all’inizio?', 'In una selva oscura, dopo aver perso la via giusta (vv. 1–3).'],
-    ['Quali fiere incontra, in ordine?', 'Lonza, leone e lupa (vv. 31–54).'],
-    ['Quale fiera lo ricaccia verso la selva?', 'La lupa. Dante perde la speranza di salire (vv. 49–60).'],
-    ['Perché Dante chiama Virgilio «maestro»?', 'Ha studiato la sua opera e da lui ha imparato uno stile poetico (vv. 79–87).'],
-    ['Che cosa propone Virgilio a Dante?', 'Un altro viaggio. Sarà la sua guida nel regno dei dannati e poi tra le anime che sperano nella salvezza (vv. 91–93 e 112–123).'],
-    ['Che figura trovi nel paragone con il naufrago?', 'Una similitudine. La persona scampata al mare guarda l’acqua pericolosa come Dante guarda indietro verso il luogo appena lasciato (vv. 22–27).'],
-    ['Come viene descritta la lonza e che cosa rappresenta nella lettura tradizionale?', 'È agile, rapida e ha il pelo maculato (vv. 31–36). Nella lettura tradizionale rappresenta la lussuria, cioè il desiderio sessuale senza misura.'],
-    ['Che cosa annuncia Virgilio sul veltro?', 'Un cane da caccia vincerà la lupa. La profezia contrappone la sapienza, l’amore e la virtù all’avidità della bestia (vv. 100–111).'],
-    ['Perché Virgilio non accompagnerà Dante fino in Paradiso?', 'Virgilio dice che Dio non gli permette di condurre altri nella sua città. Annuncia che lo affiderà a una guida più degna, Beatrice (vv. 121–126).'],
-    ['Perché il canto I è il proemio di tutta la Commedia?', 'Introduce la condizione iniziale di Dante, il bisogno di una guida e il viaggio nei tre regni (vv. 112–136).'],
   ],
   sceltaMultipla: [
     ['Quale verbo mostra che Dante prova paura anche mentre racconta?', [

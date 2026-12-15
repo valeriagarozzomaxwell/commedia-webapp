@@ -175,17 +175,4 @@ const canto = {
     [37, 39, 'Capii che a quel tormento sono condannati i peccatori carnali, che fanno prevalere il desiderio sulla ragione.', '«Enno» significa «sono». Spiega «talento» come «desiderio» e indica quale dei due termini viene sottomesso.', 'La pena traduce in una bufera la forza da cui le anime si lasciarono trascinare in vita.'],
     [133, 138, 'Quando leggemmo che Lancillotto baciava la bocca desiderata di Ginevra, Paolo, che non sarà mai separato da me, mi baciò sulla bocca tremando. Il libro e chi lo scrisse furono i nostri intermediari, come Galeotto per gli amanti del romanzo. Quel giorno non leggemmo oltre.', 'Distingui i due baci. «Riso» indica la bocca sorridente. «Questi» è Paolo e «fia» significa «sarà».', 'Il testo interrompe il racconto dopo il bacio. Le conseguenze restano affidate a ciò che il lettore può dedurre.'],
   ],
-  schede: [
-    ["Chi viene preso da Amore ai vv. 101 e 104?","Prima Paolo («costui»), poi Francesca («mi»). In entrambi i casi il soggetto è Amore."],
-    ['In quale cerchio siamo?', 'Nel secondo cerchio, dopo il Limbo (vv. 1–3).'],
-    ['Come assegna le anime Minosse?', 'Dopo la confessione indica con i giri della coda la profondità del cerchio assegnato (vv. 7–15).'],
-    ['Che cosa significa «talento» al v. 39?', 'Desiderio. I lussuriosi lo fecero prevalere sulla ragione.'],
-    ['Perché la bufera è un contrappasso per analogia?', 'Le anime che si lasciarono trascinare dalla passione ora sono trascinate senza tregua dal vento (vv. 31–45).'],
-    ['Che effetto produce il paragone con le colombe?', 'Porta in primo piano il movimento congiunto di Paolo e Francesca (vv. 82–85).'],
-    ['Chi parla e chi piange?', 'Francesca racconta. Paolo piange e rimane in silenzio (vv. 139–140).'],
-    ['Come si chiama la ripetizione di «Amor»?', 'Anafora. Qui mette in risalto Amore come soggetto delle azioni (vv. 100–106).'],
-    ['Chi legge di Lancillotto e Ginevra?', 'Paolo e Francesca. Il bacio del romanzo precede il loro (vv. 127–136).'],
-    ['In che senso il libro è Galeotto?', 'Fa da intermediario tra Paolo e Francesca, come Galeotto nel romanzo (v. 137).'],
-    ['Come termina il canto?', 'Dante sviene per la pietà e cade come un corpo morto (vv. 139–142).'],
-  ],
 };

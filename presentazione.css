@@ -85,8 +85,6 @@
 .dite #sintesi h2 { color: #216148; }
 .dite #esercizi h2 { color: #235585; }
 .dite #flashcard h3 { color: #624273; }
-.dite #flashcard { background: #f7f2fa; }
-.dite #mostra { background: #624273; }
 .dite .discesa { list-style: none; padding: 0; max-width: 40em; }
 .discesa li + li::before { content: ''; display: block; height: .75em; margin-left: 2em; border-left: 2px solid #095665; }
 .discesa a { display: flex; align-items: center; gap: .8em; padding: .6em; background: white; border: 1px solid var(--line); border-radius: .4em; text-decoration: none; }

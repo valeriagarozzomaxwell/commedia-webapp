@@ -160,64 +160,6 @@ if (!location.hash) {
   document.querySelector('#analisi').scrollIntoView();
 }
 
-const chiaveCarte = 'carte.' + titoloCanto;
-const difficili = new Set(leggiLocale(chiaveCarte, []));
-const tutte = canto.schede.map((_,i)=>i);
-let mazzo = tutte;
-let scheda = 0;
-const risposta = document.querySelector('#risposta');
-const rivela = document.querySelector('#rivela');
-const avanti = document.querySelector('#avanti');
-const avanzamento = document.createElement('progress');
-avanzamento.setAttribute('aria-label','Avanzamento nelle flashcard');
-document.querySelector('#progresso').after(avanzamento);
-const valutazione = elemento('div','');
-valutazione.className='actions';
-const ripeti = elemento('button','');
-const ricomincia = elemento('button','Tutte le schede');
-ricomincia.className='secondary';
-avanti.after(ripeti,ricomincia);
-rivela.parentElement.before(valutazione);
-function mostraRisposta(visibile) {
-  valutazione.hidden = risposta.hidden = !visibile;
-  rivela.setAttribute('aria-expanded', String(visibile));
-  rivela.textContent = visibile ? 'Nascondi risposta' : 'Mostra risposta';
-}
-function aggiornaScheda() {
-  const fine = scheda>=mazzo.length;
-  avanzamento.max = mazzo.length;
-  avanzamento.value = Math.min(scheda+1,mazzo.length);
-  const [domanda,testo] = fine ? ['Ripasso concluso',''] : canto.schede[mazzo[scheda]];
-  mostraRisposta(false);
-  avanti.hidden = rivela.hidden = fine;
-  ricomincia.hidden = !fine && mazzo===tutte;
-  ripeti.hidden = !difficili.size || (mazzo!==tutte && !fine);
-  ripeti.textContent = 'Ripassa solo le difficili ('+difficili.size+')';
-  document.querySelector('#progresso').textContent = fine ? 'Da ripassare: '+difficili.size : 'Scheda '+(scheda+1)+' di '+mazzo.length;
-  document.querySelector('#domanda').textContent = domanda;
-  risposta.textContent = testo;
-}
-function cambiaCarta(i) {
-  scheda=i;
-  aggiornaScheda();
-  (rivela.hidden ? ripeti.hidden ? ricomincia : ripeti : rivela).focus({preventScroll:true});
-  document.querySelector('#flashcard').scrollIntoView();
-}
-for (const testo of ['La sapevo','Da ripassare']) {
-  const b = elemento('button',testo);
-  b.onclick=()=>{
-    if (testo==='La sapevo') difficili.delete(mazzo[scheda]);
-    else difficili.add(mazzo[scheda]);
-    salvaLocale(chiaveCarte,[...difficili]);
-    cambiaCarta(scheda+1);
-  };
-  valutazione.append(b);
-}
-ripeti.onclick=()=>{ mazzo=[...difficili]; cambiaCarta(0); };
-ricomincia.onclick=()=>{ mazzo=tutte; cambiaCarta(0); };
-rivela.onclick=()=>{ mostraRisposta(risposta.hidden); if (!risposta.hidden) valutazione.firstChild.focus(); };
-avanti.onclick=()=>cambiaCarta(scheda+1);
-aggiornaScheda();
 function aggiungiCorrezione(form, comando, correggi, giusta) {
   const pulsante = elemento('button', comando);
   pulsante.type = 'submit';

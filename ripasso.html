@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it" data-view="cellulare">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ripasso con le flashcard · Divina Commedia</title>
+  <link rel="stylesheet" href="stile.css">
+  <script defer src="visualizzazione.js"></script>
+  <script defer src="indice.js"></script>
+  <script defer src="dati-ricerca.js"></script>
+  <script defer src="cerca.js"></script>
+  <script defer src="carte.js"></script>
+  <script defer src="flashcard.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="home.html">Commedia <span>Inferno</span></a>
+      <button type="button" class="secondary indice-comando" data-apri-indice>Indice</button>
+      <div class="view" role="group" aria-label="Visualizzazione">
+        <button type="button" data-view-button="cellulare" aria-pressed="true">Cellulare</button>
+        <button type="button" data-view-button="lim" aria-pressed="false">LIM</button>
+      </div>
+    </div>
+  </header>
+  <main id="contenuto" tabindex="-1">
+    <header class="hero">
+      <h1>Ripasso con le flashcard</h1>
+    </header>
+    <section id="flashcard" aria-label="Ripasso personalizzato">
+      <form id="selezione">
+        <fieldset>
+          <legend>Che cosa vuoi ripassare?</legend>
+          <p>Scegli una o più sezioni. Le domande usciranno in ordine casuale. Su questo dispositivo ritroverai la tua ultima selezione.</p>
+          <div class="actions">
+            <button type="button" class="secondary" id="tutto">Seleziona tutto</button>
+            <button type="button" class="secondary" id="niente">Deseleziona tutto</button>
+          </div>
+          <div id="argomenti"></div>
+        </fieldset>
+        <div class="actions">
+          <button type="submit" id="inizia" disabled>Inizia il ripasso</button>
+          <output id="conteggio" aria-live="polite"></output>
+        </div>
+      </form>
+    </section>
+    <p><a href="home.html">← Pagina iniziale</a></p>
+  </main>
+</body>
+</html>

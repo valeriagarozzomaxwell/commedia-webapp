@@ -11,6 +11,8 @@
   <script defer src="dati-ricerca.js"></script>
   <script defer src="cerca.js"></script>
   <script defer src="dite.js"></script>
+  <script defer src="carte.js"></script>
+  <script defer src="flashcard.js"></script>
 </head>
 <body>
   <a class="skip" href="#contenuto">Vai al contenuto</a>
@@ -110,17 +112,15 @@
     </section>
     <section id="esercizi">
       <h2>Esercizi e ripasso</h2>
-      <div id="flashcard" class="riquadro"><h3>Flashcard</h3>
-        <p id="domanda" aria-live="polite"></p><p id="risposta" hidden></p>
-        <div class="actions"><button id="mostra">Mostra risposta</button><button id="avanti" class="secondary">Successiva</button></div>
-      </div>
+      <section id="flashcard" data-canto="VII–IX" aria-labelledby="titolo-flashcard">
+        <h3 id="titolo-flashcard">Flashcard</h3>
+      </section>
       <h3 id="completa">Completa la mappa</h3>
       <p>Associa ogni luogo al gruppo di dannati e alla sua pena.</p>
       <form id="abbina"></form>
       <h3 id="scelta">Scelta multipla</h3>
       <div id="quiz"></div>
     </section>
-    <div class="actions"><a href="canto-vi.html">← Canto VI</a><a href="#percorso">Torna alla mappa</a></div>
   </main>
 </body>
 </html>
