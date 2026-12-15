@@ -78,3 +78,32 @@
 }
 .mappa-inferno {background:#e9f1f1}
 .mappa-inferno .soglia summary {background:#f3f8f8}
+
+/* Raccordo tra il terzo e il sesto cerchio */
+.dite { overflow-wrap: anywhere; }
+.dite h2 { color: #832d47; }
+.dite #sintesi h2 { color: #216148; }
+.dite #esercizi h2 { color: #235585; }
+.dite #flashcard h3 { color: #624273; }
+.dite #flashcard { background: #f7f2fa; }
+.dite #mostra { background: #624273; }
+.dite .discesa { list-style: none; padding: 0; max-width: 40em; }
+.discesa li + li::before { content: ''; display: block; height: .75em; margin-left: 2em; border-left: 2px solid #095665; }
+.discesa a { display: flex; align-items: center; gap: .8em; padding: .6em; background: white; border: 1px solid var(--line); border-radius: .4em; text-decoration: none; }
+.discesa b { background: #095665; color: white; text-align: center; border-radius: 50%; flex: 0 0 2.4em; line-height: 2.4; font-family: var(--titoli); font-size: 1.15em; }
+.discesa li:first-child a { background: #eef4fa; }
+.discesa li:last-child a { background: #eef7f1; }
+.discesa li:nth-child(4) a, .dite .soglia { background: #f9eef1; color: #832d47; }
+.discesa a:hover { text-decoration: underline; }
+.dite .soglia { padding: .5em; text-align: center; }
+.dite figure { margin: 1em 0; }
+.dite img { display: block; width: 100%; height: auto; margin-bottom: .5em; }
+.dite figcaption { font-size: .9em; }
+.dite select { display: block; font: inherit; margin: .25em 0; width: 100%; max-width: 30em; padding: .4em; background: white; color: inherit; border: 1px solid #54747b; border-radius: .3em; }
+.dite label { display: block; padding-block: .4em; cursor: pointer; }
+.dite .esito:not(:empty) { padding: .6em; background: #f9eef1; }
+.dite .esito.giusto { background: #e5f4ea; }
+.dite #quiz form { margin-top: 1em; }
+@media (min-width: 60rem) {
+  [data-view="lim"] .dite .incisioni { display: grid; grid-template-columns: 1fr 1.83fr; gap: 1em; }
+}

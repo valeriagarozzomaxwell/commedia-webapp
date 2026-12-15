@@ -361,3 +361,13 @@ main h2 { color:var(--brick); letter-spacing:-.02em; }
 #esercizi .secondary {color:var(--tono);border-color:var(--tono)}
 #flashcard .flash {border-top-color:var(--prugna);background:linear-gradient(115deg,#fff,#f8f4fb)}
 #flashcard progress {accent-color:var(--prugna)}
+
+.orientamento .scala-testo {
+  flex: none; min-width: 42px; padding: 3px; color: #095665;
+  font-size: 17px; font-weight: 700; text-decoration: none; background: #eaf4f5;
+}
+.orientamento .scala-testo:disabled { opacity: .55; cursor: default; }
+@media (max-width: 48rem) {
+  .masthead .orientamento { gap: 3px; padding-inline: 5px; font-size: 14px; }
+  .orientamento a:first-child { display: block; min-width: 0; min-height: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-block: 12px; }
+}

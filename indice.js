@@ -157,6 +157,16 @@ const pagineIndice = [
       ['I tre canti VI a confronto', 'confronto'],
     ], 'canti-politici.html'],
   ]],
+  ['Inferno · VII–IX · Da Ciacco a Farinata', 'dite.html', [
+    ['Il percorso verso Dite', 'percorso'],
+    ['VII · Avari e prodighi', 'pluto', [['La palude Stigia', 'stige']]],
+    ['VIII · Flegiàs e Filippo Argenti', 'argenti', [['Le porte di Dite', 'porta']]],
+    ['IX · Le Furie e il messo celeste', 'furie', [['Verso il canto X', 'tombe']]],
+    ['Sintesi visiva', 'sintesi'],
+    ['Esercizi e ripasso', 'esercizi', [
+      ['Flashcard', 'flashcard'], ['Completa la mappa', 'completa'], ['Scelta multipla', 'scelta']
+    ]],
+  ]],
 ];
 
 const apriIndice = document.querySelector('[data-apri-indice]');
@@ -266,15 +276,25 @@ document.addEventListener('DOMContentLoaded', () => {
     scala = Math.max(90, Math.min(150, scala + delta));
     radice.style.fontSize = scala + '%';
     misura.textContent = scala + '%';
+    diminuisci.disabled = scala <= 90;
+    aumenta.disabled = scala >= 150;
+    for (const tasto of [diminuisci, aumenta]) tasto.title = tasto.getAttribute('aria-label') + ' · ' + misura.textContent;
     if (delta) salvaLocale('dimensione',scala);
   }
+  const diminuisci = azione('A−', () => ridimensiona(-10));
+  const aumenta = azione('A+', () => ridimensiona(10));
+  diminuisci.setAttribute('aria-label','Riduci il testo');
+  aumenta.setAttribute('aria-label','Ingrandisci il testo');
+  diminuisci.classList.add('scala-testo');
+  aumenta.classList.add('scala-testo');
+  posizione.after(diminuisci, aumenta);
   ridimensiona(0);
   comandi.append(azione('A−',()=>ridimensiona(-10)), misura, azione('A+',()=>ridimensiona(10)));
   new ResizeObserver(() => radice.style.setProperty('--testata', testata.offsetHeight + 10 + 'px')).observe(testata);
   const pagina = percorsoCorrente;
   const canti = pagineIndice.filter(([nome]) => nome.startsWith('Inferno · Canto'));
   const indice = canti.findIndex(([,file])=>file===pagina);
-  const nome = indice >= 0 ? canti[indice][0].split(' · ')[1] : pagina==='home.html' ? 'Home' : pagina==='presentazione.html' ? 'Presentazione' : 'Canti politici';
+  const nome = indice >= 0 ? canti[indice][0].split(' · ')[1] : pagina==='home.html' ? 'Home' : pagina==='presentazione.html' ? 'Presentazione' : pagina==='dite.html' ? 'VII–IX' : 'Canti politici';
   const episodi = tutti('#analisi article');
   const preferiti = leggiLocale('versi', {});
   const elenco = crea('div','','salvati');
@@ -329,6 +349,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const vicino = canti[indice+passo];
       if (vicino) vicini.append(vai((passo<0?'← ':'')+vicino[0].split(' · ')[1]+(passo>0?' →':''), vicino[1]));
     }
+    if (pagina==='canto-vi.html') vicini.append(vai('Verso Dite · VII–IX →', 'dite.html'));
     strumenti.append(vicini);
     uno('.firma').before(vicini.cloneNode(true));
   }
