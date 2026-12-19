@@ -11,7 +11,8 @@
     IV: 'IV · Il Limbo',
     V: 'V · Paolo e Francesca',
     VI: 'VI · Ciacco e i golosi',
-    'VII–IX': 'VII–IX · Verso la città di Dite'
+    'VII–IX': 'VII–IX · Verso la città di Dite',
+    X: 'X · Farinata e Cavalcante'
   };
   box.insertAdjacentHTML('beforeend', `
     <div class="flash" hidden>

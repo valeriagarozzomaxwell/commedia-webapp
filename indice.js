@@ -175,6 +175,29 @@ const pagineIndice = [
       ['Flashcard', 'flashcard'], ['Completa la mappa', 'completa'], ['Scelta multipla', 'scelta']
     ]],
   ]],
+  ['Inferno · Canto X', 'canto-x.html', [
+    ['Analisi', 'analisi', [
+      ["Le tombe aperte nella città di Dite","analisi-v1"],
+      ["Farinata riconosce la voce di un concittadino","analisi-v22"],
+      ["La sfida tra guelfi e ghibellini","analisi-v40"],
+      ["Cavalcante e l’equivoco su Guido","analisi-v52"],
+      ["L’esilio di Dante e la difesa di Firenze","analisi-v73"],
+      ["Come vedono il tempo i dannati","analisi-v94"],
+      ["Il ritorno a Virgilio e la discesa","analisi-v115"],
+    ]],
+    ['Sintesi visiva', 'sintesi'],
+    ['Testo e parafrasi', 'lettura', [
+      ['Versi del canto', 'versi'],
+      ['Parafrasi per blocchi di versi', 'parafrasi'],
+    ]],
+    ['Esercizi e ripasso', 'esercizi', [
+      ['Scelta multipla', 'scelta-multipla'],
+      ['Parafrasi', 'esercizi-parafrasi'],
+      ['Completamento breve', 'completamento-breve'],
+      ['Riconosci il personaggio', 'personaggi'],
+      ['Flashcard', 'flashcard'],
+    ]],
+  ]],
 ];
 
 const apriIndice = document.querySelector('[data-apri-indice]');
@@ -589,7 +612,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const indice = document.querySelector('#titolo-indice-canti + #indice-presentazione');
   if (!indice) return;
   document.body.classList.add('copertina');
-  const miniature = ['tre-fiere','yt-2','yt-3','yt-4','yt-5','yt-6'];
+  const miniature = ['tre-fiere','yt-2','yt-3','yt-4','yt-5','yt-6','dore-farinata'];
   document.querySelectorAll('.copertina .summary > div').forEach((scheda,i)=>{
     const titolo = scheda.querySelector('dt a');
     const [canto, testo] = titolo.textContent.split(' · ');

@@ -130,5 +130,25 @@ const carteInferno = {
     ["Che cosa significa incontinenza e in quali cerchi viene punita?","È l’incapacità di frenare i propri impulsi. Riguarda i cerchi dal II al V."],
     ["Quale confine segnano le mura di Dite?","Separano l’Alto Inferno dal Basso Inferno. Oltre le mura si entra nel VI cerchio (VIII–IX)."],
     ["Perché Dante e Virgilio devono aspettare alle porte di Dite?","I diavoli si oppongono al passaggio di un vivo e chiudono la porta davanti a Virgilio (VIII)."]
+  ],
+  X: [
+    ["Dove si svolge il canto X?","Dentro Dite, nel VI cerchio, tra le tombe infuocate degli eretici (vv. 1–15)."],
+    ["Quale convinzione attribuisce Dante agli epicurei?","Che l’anima muoia insieme al corpo (vv. 13–15)."],
+    ["Come funziona il contrappasso degli epicurei?","La tomba richiama la morte definitiva in cui credevano, ma lì continuano a sentire e a parlare."],
+    ["Quando verranno chiuse le tombe?","Dopo il Giudizio universale, al ritorno delle anime riunite ai corpi (vv. 10–12)."],
+    ["Da che cosa Farinata riconosce in Dante un concittadino?","Dalla «loquela», il modo di parlare (vv. 22–27)."],
+    ["Chi è Farinata degli Uberti?","Un capo dei ghibellini fiorentini. Gli antenati guelfi di Dante furono suoi avversari (vv. 40–48)."],
+    ["Perché Dante insiste sui due ritorni dei guelfi?","Risponde alle due cacciate vantate da Farinata e lo ferisce ricordando l’esilio degli Uberti (vv. 46–51)."],
+    ["Come si distinguono i due dannati dalla postura?","Farinata è eretto dalla cintura in su. Cavalcante, forse in ginocchio, mostra appena il viso (vv. 31–36 e 52–54)."],
+    ["Chi cerca Cavalcante de’ Cavalcanti?","Il figlio Guido, poeta e amico di Dante (vv. 55–63)."],
+    ["Perché Cavalcante pensa che Guido possa accompagnare Dante?","Crede che basti l’ingegno. Dante spiega di aver bisogno di una guida (vv. 58–63)."],
+    ["Perché «ebbe» spaventa Cavalcante?","Il passato remoto gli fa temere che Guido sia morto. Il silenzio di Dante rafforza l’equivoco (vv. 63–72)."],
+    ["Quale parola riunisce le due parti del dialogo con Farinata?","«Arte», la capacità di tornare dall’esilio (vv. 51, 77 e 81)."],
+    ["Quale destino aspetta Dante prima di cinquanta cicli lunari?","Conoscerà la difficoltà del ritorno. L’esilio inizierà nel 1302 (vv. 79–81)."],
+    ["Che cosa richiama il rosso dell’Arbia?","Il sangue versato a Montaperti nel 1260, quando i ghibellini sconfissero i guelfi (vv. 85–87)."],
+    ["Perché Farinata contrappone «non fu’ io sol» a «fu’ io solo»?","Combatté con altri a Montaperti, ma a Empoli rivendica di aver difeso Firenze da solo (vv. 88–93)."],
+    ["Che cosa spiega la similitudine della vista debole?","I dannati vedono eventi futuri lontani, ma per conoscere il presente hanno bisogno di notizie (vv. 100–105)."],
+    ["Quale messaggio affida Dante a Farinata?","Deve dire a Cavalcante che Guido è vivo e spiegare il ritardo nella risposta (vv. 109–114)."],
+    ["A chi rimanda Virgilio per chiarire il futuro di Dante?","A Beatrice, evocata attraverso la luce del suo sguardo (vv. 127–132)."]
   ]
 };

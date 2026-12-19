@@ -1,5 +1,23 @@
 // Ogni riga richiede tutti gli indizi indicati. Le alternative sono separate da |.
 const griglieParafrasi = {
+  'X-22': [
+    ['Il richiamo al toscano ancora vivo', /toscan/, /viv/],
+    ['La città di Dite', /dite\b|citta .*fuoco|citta .*fiamme|citta .*infuocat/],
+    ['La cortesia nel parlare', /parl|esprim|linguagg|discorr/, /rispett|cortese|educat|gentil|garb|dignitos|decoros|nobil/],
+    ['La richiesta di fermarsi', /ferm|sost|arrest|resta qui/]
+  ],
+  'X-70': [
+    ['Il ritardo di Dante nel rispondere', /esit|tard|indug|tempo|attesa|aspetta|silenz|non .*subito/, /rispo|repli/],
+    ['La caduta del padre', /cavalcante|padre|ombra|dannato|egli|lui/, /cadd|ricad|ricasc|ripiomb|lascio cadere/],
+    ['La direzione del movimento', /indietro|schiena|supin|rovescio|all indietro/],
+    ['La scomparsa alla vista', /scompar|spari|non .*piu|sottrasse alla vista/]
+  ],
+  'X-100': [
+    ['Il paragone con chi ha la vista debole', /come|simil|pari/, /male|debol|difett|poco|non .*bene|debole|scars|presbit/],
+    ['La capacità di vedere ciò che è lontano', /ved|scorg|distingu/, /lontan|distan/],
+    ['La luce concessa da Dio', /dio\b|signore|divin|creatore/, /luce|illumin|splend|rischiar|conced/],
+    ['Il limite della conoscenza', /fino|fin qui|tanto|misura|limite|questo punto|soltanto|solo/]
+  ],
   'I-10': [
     ['La difficoltà di spiegare o ricordare', /non (?:so|saprei|riesco|ricordo|posso|sapevo|riuscivo)|difficile|fatica|incert/],
     ['L’ingresso di Dante nella selva', /entr|finii|ritrov|capit|giun|arriv/, /come|com e|selva|bosco|foresta|li dentro/],
@@ -92,6 +110,7 @@ const griglieParafrasi = {
 };
 
 const lessicoDaRiscrivere = {
+  'X-22':'tosco piacciati loco foco', 'X-70':'dimora facea parve fora', 'X-100':'veggiam mala cotanto duce',
   'I-10':'ridir intrai verace', 'I-103':'peltro virtute', 'I-136':'allor li tenni dietro',
   'III-34':'elli tegnon visser sanza lodo furon fuoro', 'III-94':'duca caron crucciare vuolsi cola puote dimandare',
   'III-112':'appresso similemente gittansi lito augel', 'V-10':'loco cignesi quantunque',
