@@ -94,6 +94,7 @@ const pagineIndice = [
       ['Scelta multipla', 'scelta-multipla'],
       ['Parafrasi', 'esercizi-parafrasi'],
       ['Completamento breve', 'completamento-breve'],
+      ['Riconosci il personaggio', 'personaggi'],
       ['Flashcard', 'flashcard'],
     ]],
   ]],
@@ -131,6 +132,7 @@ const pagineIndice = [
       ['Scelta multipla', 'scelta-multipla'],
       ['Parafrasi', 'esercizi-parafrasi'],
       ['Completamento breve', 'completamento-breve'],
+      ['Riconosci il personaggio', 'personaggi'],
       ['Flashcard', 'flashcard'],
     ]],
   ]],
@@ -152,6 +154,7 @@ const pagineIndice = [
       ['Scelta multipla', 'scelta-multipla'],
       ['Parafrasi', 'esercizi-parafrasi'],
       ['Completamento breve', 'completamento-breve'],
+      ['Riconosci il personaggio', 'personaggi'],
       ['Flashcard', 'flashcard'],
     ]],
     ['Approfondimento · Il tema politico nella Commedia', null, [

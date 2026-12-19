@@ -85,7 +85,7 @@
   function attivita(tipo, id) {
     const area = document.getElementById(id);
     area.classList.add('allenamento');
-    const prove = allenamentoI.filter(p => p.tipo === tipo);
+    const prove = eserciziCanto.filter(p => p.tipo === tipo);
     const schede = prove.map((p, i) => scheda(p, i + 1));
     area.append(...schede);
     const barra = document.createElement('div');

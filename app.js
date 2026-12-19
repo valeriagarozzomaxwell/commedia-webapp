@@ -178,49 +178,8 @@ function aggiungiCorrezione(form, comando, correggi, giusta) {
   form.addEventListener('input', () => esito.replaceChildren());
 }
 
-for (const [domanda, opzioni, corretta, spiegazione] of canto.sceltaMultipla ?? []) {
-  const form = document.createElement('form');
-  const gruppo = document.createElement('fieldset');
-  gruppo.append(elemento('legend', domanda));
-  for (const [indice, opzione] of opzioni.entries()) {
-    const etichetta = document.createElement('label');
-    const scelta = document.createElement('input');
-    scelta.type = 'radio';
-    scelta.name = 'risposta';
-    scelta.value = indice;
-    scelta.required = true;
-    etichetta.append(scelta, ' ' + opzione);
-    gruppo.append(etichetta);
-  }
-  form.append(gruppo);
-  aggiungiCorrezione(form, 'Controlla la risposta', tentativo => [
-    Number(tentativo) === corretta ? 'Esatto.' : 'Risposta corretta: ' + opzioni[corretta],
-    spiegazione,
-  ], tentativo => Number(tentativo) === corretta);
-  document.querySelector('#domande-multiple').append(form);
-}
-
 function normalizzaRisposta(testo) {
   return testo.normalize('NFC').trim().toLocaleLowerCase('it').replace(/\s+/g, ' ').replace(/[.!?]+$/, '').trimEnd();
-}
-
-for (const [indice, [domanda, varianti, spiegazione]] of (canto.completamento ?? []).entries()) {
-  const form = document.createElement('form');
-  const campo = document.createElement('input');
-  campo.type = 'text';
-  campo.id = 'completamento-' + (indice + 1);
-  campo.name = 'risposta';
-  campo.required = true;
-  const etichetta = elemento('label', domanda);
-  etichetta.htmlFor = campo.id;
-  etichetta.className = 'prompt';
-  form.append(etichetta, campo);
-  const accettate = varianti.map(normalizzaRisposta);
-  aggiungiCorrezione(form, 'Controlla il completamento', tentativo => [
-    accettate.includes(normalizzaRisposta(tentativo)) ? 'Esatto.' : 'Una risposta possibile è «' + varianti[0] + '».',
-    spiegazione,
-  ], tentativo => accettate.includes(normalizzaRisposta(tentativo)));
-  document.querySelector('#domande-completamento').append(form);
 }
 
 const proveParafrasi = document.querySelector('#prove-parafrasi');
@@ -315,29 +274,4 @@ for (const [inizio, fine, soluzione, criteri, interpretazione] of canto.provePar
     mostraValutazione(esito,risultato,campo);
   });
   proveParafrasi.append(form);
-}
-
-for (const area of document.querySelectorAll('#domande-multiple, #domande-completamento')) {
-  if (!area.childElementCount) continue;
-  const filtro = elemento('button','Rifai solo gli esercizi sbagliati');
-  filtro.hidden = true;
-  area.before(filtro);
-  let filtrati = false;
-  function aggiornaFiltro() {
-    filtro.hidden = !filtrati && !area.querySelector('[data-errore="true"]');
-    filtro.textContent = filtrati ? 'Mostra tutti gli esercizi' : 'Rifai solo gli esercizi sbagliati';
-  }
-  area.addEventListener('corretto',aggiornaFiltro);
-  filtro.onclick=()=>{
-    filtrati=!filtrati;
-    for (const form of area.querySelectorAll('form')) {
-      form.hidden = filtrati && form.dataset.errore!=='true';
-      if (filtrati && !form.hidden) {
-        form.reset();
-        form.querySelector('.feedback').replaceChildren();
-      }
-    }
-    aggiornaFiltro();
-    area.closest('section').scrollIntoView();
-  };
 }
