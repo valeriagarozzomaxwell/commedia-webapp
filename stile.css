@@ -199,6 +199,19 @@ input[type="text"], textarea { display: block; width: min(100%, 34rem); backgrou
 .feedback p { margin: 0 0 .4em; }
 .feedback p:last-child { margin-bottom: 0; }
 .attivita { display: grid; gap: .75em; }
+.filtri-prove {display:flex; flex-wrap:wrap; align-items:center; gap:.6em; margin:1em 0; color:var(--blu)}
+.filtri-prove select {font:inherit; color:inherit; background:white; padding:.45em; border:1px solid currentColor; border-radius:.4em; min-height:44px}
+.allenamento form {scroll-margin-top:var(--testata, 9rem); overflow-wrap:anywhere}
+.allenamento form > strong {display:inline-block; color:var(--blu); background:#eaf2fc; padding:.2em .65em; border-radius:1em; margin-bottom:.45em; text-transform:capitalize}
+.allenamento blockquote {white-space:pre-line}
+.allenamento mark {background:#eaf2fc; color:#133f4b; font-weight:bold; text-decoration:underline}
+.allenamento fieldset {min-inline-size:0}
+.allenamento label:has(input:checked) {background:#eaf2fc}
+.allenamento button:disabled {display:none}
+.allenamento .secondary {margin-top:.6em}
+@media (min-width:58rem) {
+  [data-view="lim"] #domande-personaggi {grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+}
 .attivita form { min-width: 0; border: 1px solid var(--line); border-radius: .35rem; padding: .8em; background: var(--panel); }
 .attivita fieldset { border: 0; padding: 0; margin-bottom: .65em; }
 .attivita legend { font-weight: 700; }

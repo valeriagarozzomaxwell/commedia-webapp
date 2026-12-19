@@ -55,6 +55,7 @@ const pagineIndice = [
       ['Scelta multipla', 'scelta-multipla'],
       ['Parafrasi', 'esercizi-parafrasi'],
       ['Completamento breve', 'completamento-breve'],
+      ['Riconosci il personaggio', 'personaggi'],
       ['Flashcard', 'flashcard'],
     ]],
   ]],

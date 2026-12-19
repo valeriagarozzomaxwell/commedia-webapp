@@ -178,7 +178,7 @@ function aggiungiCorrezione(form, comando, correggi, giusta) {
   form.addEventListener('input', () => esito.replaceChildren());
 }
 
-for (const [domanda, opzioni, corretta, spiegazione] of canto.sceltaMultipla) {
+for (const [domanda, opzioni, corretta, spiegazione] of canto.sceltaMultipla ?? []) {
   const form = document.createElement('form');
   const gruppo = document.createElement('fieldset');
   gruppo.append(elemento('legend', domanda));
@@ -204,7 +204,7 @@ function normalizzaRisposta(testo) {
   return testo.normalize('NFC').trim().toLocaleLowerCase('it').replace(/\s+/g, ' ').replace(/[.!?]+$/, '').trimEnd();
 }
 
-for (const [indice, [domanda, varianti, spiegazione]] of canto.completamento.entries()) {
+for (const [indice, [domanda, varianti, spiegazione]] of (canto.completamento ?? []).entries()) {
   const form = document.createElement('form');
   const campo = document.createElement('input');
   campo.type = 'text';
@@ -318,6 +318,7 @@ for (const [inizio, fine, soluzione, criteri, interpretazione] of canto.provePar
 }
 
 for (const area of document.querySelectorAll('#domande-multiple, #domande-completamento')) {
+  if (!area.childElementCount) continue;
   const filtro = elemento('button','Rifai solo gli esercizi sbagliati');
   filtro.hidden = true;
   area.before(filtro);
